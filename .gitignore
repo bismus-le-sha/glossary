@@ -1,0 +1,43 @@
+# Virtual environment
+env/
+venv/
+.venv/
+
+# Byte-compiled / Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# PyCharm / JetBrains
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uvicorn / logs
+*.log
+
+# Python coverage / testing
+.coverage
+htmlcov/
+.cache/
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
